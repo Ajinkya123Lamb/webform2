@@ -3,7 +3,7 @@ function saveData() {
     const salary = document.getElementById("salary").value;
     const pass = document.getElementById("pass").value;
 
-    fetch("http://localhost:3000/save", {
+    fetch("/api/save", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
